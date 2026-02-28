@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Khelmual – Where the stadium meets the village. Futuristic sports media blending global elite coverage with grassroots heritage sports.">
+  <title>Khelmual – The Stadium & The Village</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="logo">
+        <span class="logo-icon">K</span>
+        Khelmual
+      </a>
+
+      <div class="mode-switcher" id="modeSwitcher">
+        <div class="mode-slider" id="modeSlider"></div>
+        <button class="mode-btn active" data-mode="stadium" id="btnStadium">⚡ Stadium</button>
+        <button class="mode-btn" data-mode="village" id="btnVillage">🌿 Village</button>
+      </div>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#origins">Origins</a>
+        <a href="#perf-lab">Performance</a>
+        <a href="#field-reports">Field Reports</a>
+        <a href="#greenhouse">Greenhouse</a>
+        <a href="#features-2026">2026</a>
+        <a href="#monetization" class="nav-cta">Khelmual Pass</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#stadium" data-mobile-link>The Stadium</a>
+    <a href="#village" data-mobile-link>The Village</a>
+    <a href="#origins" data-mobile-link>Origins</a>
+    <a href="#perf-lab" data-mobile-link>Performance Lab</a>
+    <a href="#field-reports" data-mobile-link>Field Reports</a>
+    <a href="#greenhouse" data-mobile-link>Greenhouse</a>
+    <a href="#features-2026" data-mobile-link>2026 Features</a>
+    <a href="#monetization" data-mobile-link>Khelmual Pass</a>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-grid"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Live — 42 matches worldwide
+        </div>
+        <h1>Where the <span class="accent">Stadium</span> meets the <span class="accent">Village</span></h1>
+        <p class="hero-desc">
+          From the roar of global arenas to the soul of grassroots play — discover, connect, and celebrate every game ever played.
+        </p>
+        <div class="hero-actions">
+          <a href="#stadium" class="btn btn-primary">Enter the Stadium →</a>
+          <a href="#village" class="btn btn-outline">Explore the Village</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card-stack">
+          <div class="hero-card hero-card-1">
+            <div class="hero-card-label">Live Now</div>
+            <div class="hero-card-title">⚽ Arsenal vs Bayern</div>
+            <div class="hero-card-stat">Champions League · 67' · 2-1</div>
+          </div>
+          <div class="hero-card hero-card-2">
+            <div class="hero-card-label">Village Story</div>
+            <div class="hero-card-title">🤼 Mizo Inbuan Revival</div>
+            <div class="hero-card-stat">Aizawl, Mizoram · 12 min read</div>
+          </div>
+          <div class="hero-card hero-card-3">
+            <div class="hero-card-label">Trending</div>
+            <div class="hero-card-title">🏎️ F1 Monaco Preview</div>
+            <div class="hero-card-stat">Performance Lab · Analytics</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== THE STADIUM ========== -->
+  <section class="stadium section-pad" id="stadium">
+    <div class="container">
+      <div class="stadium-header reveal">
+        <div>
+          <p class="section-label">The Stadium</p>
+          <h2 class="section-title">Live from the Arena</h2>
+          <p class="section-subtitle">Real-time scores, match data, and highlight reels from the world's biggest stages.</p>
+        </div>
+        <div class="sport-tabs" id="sportTabs">
+          <button class="sport-tab active" data-sport="all">All Sports</button>
+          <button class="sport-tab" data-sport="football">⚽ Football</button>
+          <button class="sport-tab" data-sport="basketball">🏀 Basketball</button>
+          <button class="sport-tab" data-sport="cricket">🏏 Cricket</button>
+          <button class="sport-tab" data-sport="f1">🏎️ Formula 1</button>
+          <button class="sport-tab" data-sport="tennis">🎾 Tennis</button>
+        </div>
+      </div>
+
+      <!-- Live Score Cards -->
+      <div class="score-grid reveal" id="scoreGrid">
+        <!-- Football -->
+        <article class="score-card" data-sport="football">
+          <div class="score-card-live"><span class="blink"></span> LIVE</div>
+          <div class="score-card-league">UEFA Champions League · Semi-final</div>
+          <div class="score-teams">
+            <div class="score-team">
+              <div class="team-info">
+                <div class="team-crest" style="background:#EF0107">ARS</div>
+                <span class="team-name">Arsenal</span>
+              </div>
+              <span class="team-score">2</span>
+            </div>
+            <div class="score-team">
+              <div class="team-info">
+                <div class="team-crest" style="background:#DC052D">BAY</div>
+                <span class="team-name">Bayern Munich</span>
+              </div>
+              <span class="team-score">1</span>
+            </div>
+          </div>
+          <div class="score-card-meta">
+            <span>67' · 2nd Half</span>
+            <span>Emirates Stadium</span>
+          </div>
+        </article>
+
+        <!-- Basketball -->
+        <article class="score-card" data-sport="basketball">
+          <div class="score-card-live"><span class="blink"></span> LIVE</div>
+          <div class="score-card-league">NBA Playoffs · Conference Finals</div>
+          <div class="score-teams">
+            <div class="score-team">
+              <div class="team-info">
+                <div class="team-crest" style="background:#552583">LAL</div>
+                <span class="team-name">LA Lakers</span>
+              </div>
+              <span class="team-score">98</span>
+            </div>
+            <div class="score-team">
+              <div class="team-info">
+                <div class="team-crest" style="background:#007A33">BOS</div>
+                <span class="team-name">Boston Celtics</span>
+              </div>
+              <span class="team-score">104</span>
+            </div>
+          </div>
+          <div class="score-card-meta">
+            <span>Q4 · 3:42</span>
+            <span>TD Garden</span>
+          </div>
+        </article>
+
+        <!-- Cricket -->
+        <article class="score-card" data-sport="cricket">
+          <div class="score-card-live"><span class="blink"></span> LIVE</div>
+          <div class="score-card-league">ICC World Cup · Group Stage</div>
+          <div class="score-teams">
+            <div class="score-team">
+              <div class="team-info">
+                <div class="team-crest" style="background:#138808">IND</div>
+                <span class="team-name">India</span>
+              </div>
+              <span class="team-score">287/4</span>
+            </div>
+            <div class="score-team">
+              <div class="team-info">
+                <div class="team-crest" style="background:#00843D">AUS</div>
+                <span class="team-name">Australia</span>
+              </div>
+              <span class="team-score">—</span>
+            </div>
+          </div>
+          <div class="score-card-meta">
+            <span>42.3 overs</span>
+            <span>Wankhede Stadium</span>
+          </div>
+        </article>
+
+        <!-- F1 -->
+        <article class="score-card" data-sport="f1">
+          <div class="score-card-live"><span class="blink"></span> LIVE</div>
+          <div class="score-card-league">Formula 1 · Monaco Grand Prix</div>
+          <div class="score-teams">
+            <div class="score-team">
+              <div class="team-info">
+                <div class="team-crest" style="background:#3671C6">VER</div>
+                <span class="team-name">M. Verstappen</span>
+              </div>
+              <span class="team-score">P1</span>
+            </div>
+            <div class="score-team">
+              <div class="team-info">
+                <div class="team-crest" style="background:#27F4D2">NOR</div>
+                <span class="team-name">L. Norris</span>
+              </div>
+              <span class="team-score">P2</span>
+            </div>
+          </div>
+          <div class="score-card-meta">
+            <span>Lap 48/78</span>
+            <span>Circuit de Monaco</span>
+          </div>
+        </article>
+
+        <!-- Tennis -->
+        <article class="score-card" data-sport="tennis">
+          <div class="score-card-live"><span class="blink"></span> LIVE</div>
+          <div class="score-card-league">Roland Garros · Quarter-final</div>
+          <div class="score-teams">
+            <div class="score-team">
+              <div class="team-info">
+                <div class="team-crest" style="background:#4A6741">DJO</div>
+                <span class="team-name">N. Djokovic</span>
+              </div>
+              <span class="team-score">6-4, 3-2</span>
+            </div>
+            <div class="score-team">
+              <div class="team-info">
+                <div class="team-crest" style="background:#C4572A">ALC</div>
+                <span class="team-name">C. Alcaraz</span>
+              </div>
+              <span class="team-score">4-6, 2-3</span>
+            </div>
+          </div>
+          <div class="score-card-meta">
+            <span>Set 2 · Game 6</span>
+            <span>Court Philippe-Chatrier</span>
+          </div>
+        </article>
+
+        <!-- Football 2 -->
+        <article class="score-card" data-sport="football">
+          <div class="score-card-league">La Liga · Matchday 34</div>
+          <div class="score-teams">
+            <div class="score-team">
+              <div class="team-info">
+                <div class="team-crest" style="background:#A50044">BAR</div>
+                <span class="team-name">FC Barcelona</span>
+              </div>
+              <span class="team-score">3</span>
+            </div>
+            <div class="score-team">
+              <div class="team-info">
+                <div class="team-crest" style="background:#FEBE10">VIL</div>
+                <span class="team-name">Villarreal</span>
+              </div>
+              <span class="team-score">1</span>
+            </div>
+          </div>
+          <div class="score-card-meta">
+            <span>FT</span>
+            <span>Camp Nou</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Match Timeline -->
+      <h3 class="highlights-label reveal">⏱ Match Timeline — Arsenal vs Bayern</h3>
+      <div class="timeline-row reveal">
+        <div class="timeline-event">
+          <div class="timeline-min">12'</div>
+          <div class="timeline-icon">⚽</div>
+          <div class="timeline-desc">Saka scores</div>
+        </div>
+        <div class="timeline-event">
+          <div class="timeline-min">28'</div>
+          <div class="timeline-icon">🟨</div>
+          <div class="timeline-desc">Müller booked</div>
+        </div>
+        <div class="timeline-event">
+          <div class="timeline-min">35'</div>
+          <div class="timeline-icon">⚽</div>
+          <div class="timeline-desc">Musiala equalises</div>
+        </div>
+        <div class="timeline-event">
+          <div class="timeline-min">HT</div>
+          <div class="timeline-icon">🔄</div>
+          <div class="timeline-desc">Half-time: 1-1</div>
+        </div>
+        <div class="timeline-event">
+          <div class="timeline-min">58'</div>
+          <div class="timeline-icon">⚽</div>
+          <div class="timeline-desc">Martinelli goal</div>
+        </div>
+        <div class="timeline-event">
+          <div class="timeline-min">62'</div>
+          <div class="timeline-icon">🟥</div>
+          <div class="timeline-desc">Upamecano red</div>
+        </div>
+      </div>
+
+      <!-- Vertical Highlights -->
+      <h3 class="highlights-label reveal">🎬 Short Highlights</h3>
+      <div class="highlights-row reveal">
+        <div class="highlight-card">
+          <div class="highlight-card-bg"></div>
+          <div class="highlight-play">▶</div>
+          <div class="highlight-card-content">
+            <div class="highlight-sport">Football</div>
+            <div class="highlight-title">Saka's curler from 25 yards</div>
+          </div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-card-bg"></div>
+          <div class="highlight-play">▶</div>
+          <div class="highlight-card-content">
+            <div class="highlight-sport">Basketball</div>
+            <div class="highlight-title">LeBron's chase-down block</div>
+          </div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-card-bg"></div>
+          <div class="highlight-play">▶</div>
+          <div class="highlight-card-content">
+            <div class="highlight-sport">Cricket</div>
+            <div class="highlight-title">Kohli's century celebration</div>
+          </div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-card-bg"></div>
+          <div class="highlight-play">▶</div>
+          <div class="highlight-card-content">
+            <div class="highlight-sport">F1</div>
+            <div class="highlight-title">Verstappen's hairpin overtake</div>
+          </div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-card-bg"></div>
+          <div class="highlight-play">▶</div>
+          <div class="highlight-card-content">
+            <div class="highlight-sport">Tennis</div>
+            <div class="highlight-title">Alcaraz drop shot masterclass</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== THE VILLAGE ========== -->
+  <section class="village section-pad" id="village">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label">The Village</p>
+        <h2 class="section-title">Stories from the Ground</h2>
+        <p class="section-subtitle">Where heritage meets heart — celebrating traditional sports, local heroes, and the games that shaped communities.</p>
+      </div>
+
+      <div class="village-grid">
+        <article class="village-card reveal">
+          <div class="village-card-img">
+            <span class="village-card-region">Mizoram, India</span>
+            <span class="village-card-icon">🤼</span>
+          </div>
+          <div class="village-card-body">
+            <h3 class="village-card-title">Inbuan: Wrestling Without Bending</h3>
+            <p class="village-card-excerpt">The ancient Mizo art of belt-wrestling, where warriors prove strength without bending their knees — a dance of balance, grip, and heritage.</p>
+            <span class="village-card-tag">Traditional Wrestling</span>
+          </div>
+        </article>
+
+        <article class="village-card reveal">
+          <div class="village-card-img">
+            <span class="village-card-region">Southeast Asia</span>
+            <span class="village-card-icon">⚽</span>
+          </div>
+          <div class="village-card-body">
+            <h3 class="village-card-title">Sepak Takraw: Feet of Fire</h3>
+            <p class="village-card-excerpt">Football meets volleyball in this gravity-defying Southeast Asian sport, played with a rattan ball and acrobatic bicycle kicks over a net.</p>
+            <span class="village-card-tag">Heritage Ball Sport</span>
+          </div>
+        </article>
+
+        <article class="village-card reveal">
+          <div class="village-card-img">
+            <span class="village-card-region">Ireland</span>
+            <span class="village-card-icon">🏈</span>
+          </div>
+          <div class="village-card-body">
+            <h3 class="village-card-title">Gaelic Football: Ireland's Heartbeat</h3>
+            <p class="village-card-excerpt">Older than soccer, fiercer than rugby — Gaelic football is the soul of Irish sport, played on parish fields and at Croke Park alike.</p>
+            <span class="village-card-tag">Celtic Heritage</span>
+          </div>
+        </article>
+
+        <article class="village-card reveal">
+          <div class="village-card-img">
+            <span class="village-card-region">Spain & Latin America</span>
+            <span class="village-card-icon">🎾</span>
+          </div>
+          <div class="village-card-body">
+            <h3 class="village-card-title">Padel: The World's Fastest-Growing Sport</h3>
+            <p class="village-card-excerpt">Enclosed courts, glass walls, and explosive rallies — padel is conquering the globe from Spanish courtyards to Latin American clubs.</p>
+            <span class="village-card-tag">Emerging Global</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== KHELMUAL ORIGINS ========== -->
+  <section class="origins section-pad" id="origins">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label">Khelmual Origins</p>
+        <h2 class="section-title">Where Play Began</h2>
+        <p class="section-subtitle">Documentary-style explorations of the ancient roots and cultural DNA of sports across civilizations.</p>
+      </div>
+
+      <div class="origins-grid">
+        <article class="origin-card reveal">
+          <div class="origin-card-visual">
+            <span class="origin-icon">🏛️</span>
+            <span class="ar-badge"><span class="ar-dot"></span> AR Preview</span>
+          </div>
+          <div class="origin-card-body">
+            <span class="origin-card-era">776 BC — Ancient Greece</span>
+            <h3 class="origin-card-title">The First Olympics</h3>
+            <p class="origin-card-text">From the sacred grounds of Olympia to the world stage — trace how a religious festival became humanity's greatest athletic tradition.</p>
+          </div>
+        </article>
+
+        <article class="origin-card reveal">
+          <div class="origin-card-visual">
+            <span class="origin-icon">🏹</span>
+            <span class="ar-badge"><span class="ar-dot"></span> AR Preview</span>
+          </div>
+          <div class="origin-card-body">
+            <span class="origin-card-era">3000 BC — Mesoamerica</span>
+            <h3 class="origin-card-title">The Mesoamerican Ballgame</h3>
+            <p class="origin-card-text">Rubber, stone courts, and cosmic significance — explore the oldest known team sport, where games could decide the fate of kings.</p>
+          </div>
+        </article>
+
+        <article class="origin-card reveal">
+          <div class="origin-card-visual">
+            <span class="origin-icon">🏇</span>
+            <span class="ar-badge"><span class="ar-dot"></span> AR Preview</span>
+          </div>
+          <div class="origin-card-body">
+            <span class="origin-card-era">600 AD — Central Asia</span>
+            <h3 class="origin-card-title">Buzkashi: The Game of Kings</h3>
+            <p class="origin-card-text">Horseback warriors competing for the carcass — Central Asia's ancient mounted sport survives as a symbol of power and prestige.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== THE PERFORMANCE LAB ========== -->
+  <section class="perf-lab section-pad" id="perf-lab">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label">The Performance Lab</p>
+        <h2 class="section-title">Train Smarter, Play Harder</h2>
+        <p class="section-subtitle">Cutting-edge sports science, AI coaching concepts, and the science behind peak performance.</p>
+      </div>
+
+      <div class="perf-grid">
+        <!-- AI Coach -->
+        <div class="ai-coach-card reveal">
+          <div class="ai-coach-header">
+            <div class="ai-avatar">🤖</div>
+            <div>
+              <div class="ai-coach-title">AI Movement Coach</div>
+              <div class="ai-coach-sub">Pose detection · Form analysis · Real-time feedback</div>
+            </div>
+          </div>
+          <div class="pose-grid">
+            <div class="pose-item">
+              <div class="pose-outline">🏃</div>
+              <div class="pose-label">Sprint Form</div>
+              <div class="pose-bar"><div class="pose-bar-fill" data-width="88" style="width:0%"></div></div>
+            </div>
+            <div class="pose-item">
+              <div class="pose-outline">🏋️</div>
+              <div class="pose-label">Squat Depth</div>
+              <div class="pose-bar"><div class="pose-bar-fill" data-width="72" style="width:0%"></div></div>
+            </div>
+            <div class="pose-item">
+              <div class="pose-outline">🤸</div>
+              <div class="pose-label">Flexibility</div>
+              <div class="pose-bar"><div class="pose-bar-fill" data-width="65" style="width:0%"></div></div>
+            </div>
+            <div class="pose-item">
+              <div class="pose-outline">⛹️</div>
+              <div class="pose-label">Jump Height</div>
+              <div class="pose-bar"><div class="pose-bar-fill" data-width="91" style="width:0%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cards -->
+        <div class="perf-card reveal">
+          <div class="perf-card-icon">🧠</div>
+          <h3 class="perf-card-title">Mental Fortitude</h3>
+          <p class="perf-card-text">Visualization techniques, pressure management, and mental conditioning used by the world's top athletes.</p>
+        </div>
+
+        <div class="perf-card reveal">
+          <div class="perf-card-icon">🥗</div>
+          <h3 class="perf-card-title">Nutrition Science</h3>
+          <p class="perf-card-text">Periodized meal plans, hydration protocols, and the latest research on performance-enhancing nutrition.</p>
+        </div>
+
+        <div class="perf-card reveal">
+          <div class="perf-card-icon">💤</div>
+          <h3 class="perf-card-title">Recovery & Sleep</h3>
+          <p class="perf-card-text">Cold therapy, sleep optimization, and active recovery strategies backed by sports science research.</p>
+        </div>
+
+        <div class="perf-card reveal">
+          <div class="perf-card-icon">📊</div>
+          <h3 class="perf-card-title">Data Analytics</h3>
+          <p class="perf-card-text">Track your metrics, compare with benchmarks, and use AI-powered insights to elevate your training regimen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FIELD REPORTS ========== -->
+  <section class="field-reports section-pad" id="field-reports">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label">Field Reports</p>
+        <h2 class="section-title">From the Khelmuals</h2>
+        <p class="section-subtitle">Citizen journalism from local sports communities — stories translated instantly, voices amplified globally.</p>
+      </div>
+
+      <div class="reports-grid">
+        <article class="report-card reveal">
+          <div class="report-author">
+            <div class="report-avatar">ZT</div>
+            <div>
+              <div class="report-name">Zothansanga Tlau</div>
+              <div class="report-loc">📍 Aizawl, Mizoram</div>
+            </div>
+          </div>
+          <h3 class="report-title">The Return of Inbuan in Chapchar Kut Festival</h3>
+          <p class="report-text">Under monsoon skies, the village of Serchhip witnessed the largest Inbuan gathering in a decade. Young wrestlers trained by elders stepped into the ring as thousands watched…</p>
+          <div class="report-lang-badges">
+            <span class="lang-badge"><span class="translate-icon">🌐</span> Mizo</span>
+            <span class="lang-badge"><span class="translate-icon">🌐</span> English</span>
+            <span class="lang-badge"><span class="translate-icon">🌐</span> Hindi</span>
+          </div>
+        </article>
+
+        <article class="report-card reveal">
+          <div class="report-author">
+            <div class="report-avatar">AP</div>
+            <div>
+              <div class="report-name">Ana Pérez</div>
+              <div class="report-loc">📍 Valencia, Spain</div>
+            </div>
+          </div>
+          <h3 class="report-title">Padel Courts Are Replacing Tennis Clubs Across Spain</h3>
+          <p class="report-text">In the suburbs of Valencia, three tennis clubs have converted their courts. The sound of padel now echoes through neighbourhoods that once heard only the bounce of tennis balls…</p>
+          <div class="report-lang-badges">
+            <span class="lang-badge"><span class="translate-icon">🌐</span> Spanish</span>
+            <span class="lang-badge"><span class="translate-icon">🌐</span> English</span>
+            <span class="lang-badge"><span class="translate-icon">🌐</span> French</span>
+          </div>
+        </article>
+
+        <article class="report-card reveal">
+          <div class="report-author">
+            <div class="report-avatar">SK</div>
+            <div>
+              <div class="report-name">Somchai Kittisak</div>
+              <div class="report-loc">📍 Bangkok, Thailand</div>
+            </div>
+          </div>
+          <h3 class="report-title">Sepak Takraw Street League Draws 500 Youth Players</h3>
+          <p class="report-text">Bangkok's Chatuchak district hosted its first-ever takraw street league. Teams from 12 districts competed barefoot on improvised courts, reviving a tradition fading in urban centers…</p>
+          <div class="report-lang-badges">
+            <span class="lang-badge"><span class="translate-icon">🌐</span> Thai</span>
+            <span class="lang-badge"><span class="translate-icon">🌐</span> English</span>
+            <span class="lang-badge"><span class="translate-icon">🌐</span> Malay</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== THE GREENHOUSE ========== -->
+  <section class="greenhouse section-pad" id="greenhouse">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label">The Greenhouse</p>
+        <h2 class="section-title">Growing the Game</h2>
+        <p class="section-subtitle">Youth development, scouting, sustainability, and finding Khelmuals (playgrounds) near you.</p>
+      </div>
+
+      <div class="greenhouse-content">
+        <!-- World Map -->
+        <div class="world-map reveal">
+          <div class="map-title">🗺️ Nearby Khelmuals — Playgrounds & Fields</div>
+          <div class="map-dots">
+            <div class="map-dot" style="top:30%;left:15%">
+              <div class="map-dot-tooltip">Croke Park, Dublin</div>
+            </div>
+            <div class="map-dot" style="top:45%;left:42%">
+              <div class="map-dot-tooltip">Serchhip Ground, Mizoram</div>
+            </div>
+            <div class="map-dot" style="top:55%;left:65%">
+              <div class="map-dot-tooltip">Chatuchak Courts, Bangkok</div>
+            </div>
+            <div class="map-dot" style="top:38%;left:30%">
+              <div class="map-dot-tooltip">Valencia Padel Club</div>
+            </div>
+            <div class="map-dot" style="top:65%;left:80%">
+              <div class="map-dot-tooltip">MCG, Melbourne</div>
+            </div>
+            <div class="map-dot" style="top:20%;left:55%">
+              <div class="map-dot-tooltip">Luzhniki, Moscow</div>
+            </div>
+            <div class="map-dot" style="top:50%;left:20%">
+              <div class="map-dot-tooltip">Maracanã, Rio</div>
+            </div>
+            <div class="map-dot" style="top:35%;left:50%">
+              <div class="map-dot-tooltip">Wankhede, Mumbai</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Info Cards -->
+        <div class="greenhouse-cards">
+          <div class="gh-card reveal">
+            <div class="gh-card-icon">🌱</div>
+            <div>
+              <h4 class="gh-card-title">Youth Scouting Network</h4>
+              <p class="gh-card-text">Connecting young talent with academies and mentors across 40 countries through our community-driven platform.</p>
+            </div>
+          </div>
+          <div class="gh-card reveal">
+            <div class="gh-card-icon">♻️</div>
+            <div>
+              <h4 class="gh-card-title">Sustainable Playgrounds</h4>
+              <p class="gh-card-text">Tracking and supporting eco-friendly sports infrastructure built with recycled materials and solar power.</p>
+            </div>
+          </div>
+          <div class="gh-card reveal">
+            <div class="gh-card-icon">🏕️</div>
+            <div>
+              <h4 class="gh-card-title">Community Camps</h4>
+              <p class="gh-card-text">Free coaching clinics and multi-sport festivals organized by local Khelmual ambassadors every quarter.</p>
+            </div>
+          </div>
+          <div class="gh-card reveal">
+            <div class="gh-card-icon">📍</div>
+            <div>
+              <h4 class="gh-card-title">Find a Field</h4>
+              <p class="gh-card-text">Interactive map showing open playgrounds, courts, and community fields near you — filter by sport type.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 2026 FEATURES ========== -->
+  <section class="features-2026 section-pad" id="features-2026">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label">Coming in 2026</p>
+        <h2 class="section-title">The Future of Sports Media</h2>
+        <p class="section-subtitle">Innovative concepts pushing the boundary of how fans experience, discuss, and discover sports.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Digital Twin -->
+        <article class="feature-card reveal">
+          <div class="feature-card-visual">
+            <span class="feature-icon">🏟️</span>
+            <span class="feature-year-badge">2026 Concept</span>
+          </div>
+          <div class="feature-card-body">
+            <h3 class="feature-card-title">Digital Twin Stadiums</h3>
+            <p class="feature-card-text">Virtually walk through iconic stadiums in 3D — explore architecture, view angles, and relive historic moments from any seat.</p>
+            <a href="#" class="btn btn-primary" style="font-size:.75rem;padding:.5rem 1rem">Preview Experience →</a>
+          </div>
+        </article>
+
+        <!-- Unity Feed -->
+        <article class="feature-card reveal">
+          <div class="feature-card-visual">
+            <span class="feature-icon">💬</span>
+            <span class="feature-year-badge">2026 Concept</span>
+          </div>
+          <div class="feature-card-body">
+            <h3 class="feature-card-title">The Unity Feed</h3>
+            <p class="feature-card-text">A global discussion feed where fans converse across languages in real time — powered by instant translation badges and cultural context.</p>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:.5rem">
+              <span class="lang-badge"><span class="translate-icon">🌐</span> ES→EN</span>
+              <span class="lang-badge"><span class="translate-icon">🌐</span> TH→EN</span>
+              <span class="lang-badge"><span class="translate-icon">🌐</span> MZ→EN</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Scout Mode -->
+        <article class="feature-card reveal">
+          <div class="feature-card-visual">
+            <span class="feature-icon">🎯</span>
+            <span class="feature-year-badge">2026 Concept</span>
+          </div>
+          <div class="feature-card-body">
+            <h3 class="feature-card-title">Scout Mode</h3>
+            <p class="feature-card-text">Upload your best clips and let AI-style analysis rank your skills. Leaderboards, comparisons, and direct scouting pathways.</p>
+            <div class="scout-meter">
+              <div class="meter-label"><span>Speed</span><span>92</span></div>
+              <div class="meter-bar"><div class="meter-fill speed" data-width="92" style="width:0%"></div></div>
+              <div class="meter-label"><span>Skill</span><span>87</span></div>
+              <div class="meter-bar"><div class="meter-fill skill" data-width="87" style="width:0%"></div></div>
+              <div class="meter-label"><span>Vision</span><span>78</span></div>
+              <div class="meter-bar"><div class="meter-fill vision" data-width="78" style="width:0%"></div></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MONETIZATION ========== -->
+  <section class="monetization section-pad" id="monetization">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label">Support the Mission</p>
+        <h2 class="section-title">Khelmual Plans</h2>
+        <p class="section-subtitle">No ads. No distractions. Just premium access to the sports content that matters to you.</p>
+      </div>
+
+      <div class="mono-grid">
+        <!-- Khelmual Pass -->
+        <div class="mono-card mono-card-featured reveal">
+          <div class="mono-card-icon">🏆</div>
+          <h3 class="mono-card-title">Khelmual Pass</h3>
+          <p class="mono-card-text">Full access to premium content, grassroots live streams, and exclusive Village documentaries.</p>
+          <div class="mono-price">$7.99 <span>/month</span></div>
+          <div class="mono-features">
+            <div class="mono-feature"><span class="check">✓</span> Unlimited grassroots streams</div>
+            <div class="mono-feature"><span class="check">✓</span> Exclusive documentaries</div>
+            <div class="mono-feature"><span class="check">✓</span> Ad-free experience</div>
+            <div class="mono-feature"><span class="check">✓</span> Community badges</div>
+          </div>
+          <a href="#" class="btn-mono btn-mono-primary">Get Khelmual Pass</a>
+        </div>
+
+        <!-- Marketplace -->
+        <div class="mono-card reveal">
+          <div class="mono-card-icon">🛍️</div>
+          <h3 class="mono-card-title">Marketplace</h3>
+          <p class="mono-card-text">Discover and shop niche regional sports gear — from handcrafted Sepak Takraw balls to artisan GAA hurls.</p>
+          <div class="mono-price">Shop <span>unique gear</span></div>
+          <div class="mono-features">
+            <div class="mono-feature"><span class="check">✓</span> Curated regional gear</div>
+            <div class="mono-feature"><span class="check">✓</span> Artisan sports equipment</div>
+            <div class="mono-feature"><span class="check">✓</span> Fair trade certified</div>
+            <div class="mono-feature"><span class="check">✓</span> Global shipping</div>
+          </div>
+          <a href="#" class="btn-mono btn-mono-outline">Browse Marketplace</a>
+        </div>
+
+        <!-- Scouting Premium -->
+        <div class="mono-card reveal">
+          <div class="mono-card-icon">📋</div>
+          <h3 class="mono-card-title">Scouting Premium</h3>
+          <p class="mono-card-text">Professional access for coaches, scouts, and academies — advanced analytics, talent databases, and direct messaging.</p>
+          <div class="mono-price">$29.99 <span>/month</span></div>
+          <div class="mono-features">
+            <div class="mono-feature"><span class="check">✓</span> Full Scout Mode access</div>
+            <div class="mono-feature"><span class="check">✓</span> AI talent analysis</div>
+            <div class="mono-feature"><span class="check">✓</span> Leaderboard data</div>
+            <div class="mono-feature"><span class="check">✓</span> Direct messaging</div>
+          </div>
+          <a href="#" class="btn-mono btn-mono-outline">Start Free Trial</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">K</span>
+            Khelmual
+          </a>
+          <p class="footer-desc">Where the stadium meets the village. Celebrating every game, every culture, every player — from global arenas to village grounds.</p>
+          <div class="newsletter-input">
+            <input type="email" placeholder="Your email address" aria-label="Email for newsletter">
+            <button type="button">Subscribe</button>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Explore</h4>
+          <div class="footer-links">
+            <a href="#stadium">The Stadium</a>
+            <a href="#village">The Village</a>
+            <a href="#origins">Origins</a>
+            <a href="#perf-lab">Performance Lab</a>
+            <a href="#field-reports">Field Reports</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Community</h4>
+          <div class="footer-links">
+            <a href="#greenhouse">The Greenhouse</a>
+            <a href="#features-2026">2026 Features</a>
+            <a href="#">Become a Khelmual</a>
+            <a href="#">Ambassador Program</a>
+            <a href="#">Local Events</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Company</h4>
+          <div class="footer-links">
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Press</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Khelmual. All rights reserved.</span>
+        <div class="footer-socials">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="YouTube">YT</a>
+          <a href="#" aria-label="Discord">DC</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
